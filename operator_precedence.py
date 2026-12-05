@@ -1,10 +1,10 @@
-program:-
+#program:-
 print(5+3*2)      
 print(2*3**2)     
 print(2**3**2)    
 print((2**3)**2)  
 
-output:-
+#output:-
 11
 18
 512
